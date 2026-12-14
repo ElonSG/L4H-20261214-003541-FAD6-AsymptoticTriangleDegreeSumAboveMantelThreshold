@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "32434c0a82159a5430c2b8efd45ab3c0b171b553f412cdb02ee621f388d36e22",
-      "source": {
-        "revision": "c6cf491a96fc12bd011b604842943d8faa448bc4",
-        "path": "README.md",
-        "sha256": "4942e8f36d231a74684d64f35e449c9b0163422b8081c4dbf2da938f6c7a45ee",
-        "authors": [
-          "Béla Bollobás",
-          "Paul Erdős"
-        ],
-        "locator": "Problem 1033, neutral question text, final displayed asymptotic lower bound",
-        "prior_credit": "The Erdős Problems index credits Béla Bollobás and Paul Erdős. Erdős’s 1982 survey records their earlier conjecture on a stronger degree-sum bound."
-      },
       "reading": {
         "en": {
           "statement": "For every $\\varepsilon>0$, is there a natural number $N$ such that for every $n\\ge N$, every graph $G$ satisfying the assumptions below contains a triangle with vertices $x_1,x_2,x_3$ whose degrees satisfy the following inequality?\n\n$$\n\\deg_G(x_1)+\\deg_G(x_2)+\\deg_G(x_3)\\ge \\bigl(2(\\sqrt{3}-1)-\\varepsilon\\bigr)n\n$$",
@@ -36,7 +23,44 @@
           "title": "Erdős 第 1033 题的三角形顶点度数和渐近下界",
           "value": "明确渐近下界的系数，并固定误差、顶点数和图之间的量词顺序，使每个充分大的顶点数下的全部合格图适用同一界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "误差为零时前件失败，阶数门槛包含 n=N，恰好达到边阈值的图排除在外，等于目标度数和的三角形满足结论。零至二阶无法满足严格边阈值。",
+        "correspondence": {
+          "conclusion": "对每个正实数误差，应有统一的自然数阶数门槛。每张达到门槛的合格图都须有一个三角形，三个顶点的整图度数和达到指定的实数下界。",
+          "correspondence": "对固定 n，把三角形度数和下界逐图成立写成 h(n)/n 的下界。消失误差等价于每个正误差都可由同一个最终区间控制，Mathlib 的 eventually_atTop 给出该区间。",
+          "definitions": "对充分大的 n，将 h(n) 理解为遍取严格超过 Mantel 阈值的 n 阶图时，各图最大三角形整图度数和的最小值。三角形是三个互异且两两相邻的顶点。",
+          "hypotheses": "两种语言都要求 n 个顶点的有限无向简单图，边数严格超过实值 n²/4。Lean 用 Fin n 标号，并以自然数精确比较 n² 与四倍边数。",
+          "reviewer": "site-review-J8JsgvQ6JxdhBLtf8chH66qkQ2VJCVSBSsN7S5fgJV0",
+          "scope": "目标完整覆盖索引末尾的指定系数是非问。索引开头的一般估计、后面的高阶团推广和 1982 年的三除以二下界各有独立范围。",
+          "source_statement": "Bloom 的 Erdős Problems 第 1033 题 neutral 锚点以 In particular 引出末尾的是非问，询问保证值是否达到二乘根号三减一、容许消失误差的渐近下界。"
+        },
+        "dependencies": "冻结目标仅导入 Mathlib。atTop、edgeFinset、IsNClique 与 degree 的公开定义分别落实最终区间、无序边计数、三角形和邻居数。外部否证的验收由单独的题仓流程完成。",
+        "domains": "误差是实数，阶数及边数是自然数，图的顶点是 Fin n，三角形用顶点有限集见证。计数得到的度数及阶数在结论中嵌入实数。",
+        "evidence": {
+          "audit_sha256": "6009e94784ed39dc1f32602fa8990b249810e86f9031b89101932225ae2d1997",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3196d6c65fc22a598de85f0e5ec71f4a5202e5751c6c6e1ec7121f9ab5eed446"
+        },
+        "nonvacuity": "每个 n≥3 的完全图都达到严格边阈值。外部构造在任意阶数门槛之后提供满足严格边阈值的图，并让所有三角形在同一正误差下都落在所求下界以下。",
+        "preparer": "site-publication-c6cf491a96fc12bd011b604842943d8faa448bc4",
+        "reviewer": "site-review-J8JsgvQ6JxdhBLtf8chH66qkQ2VJCVSBSsN7S5fgJV0",
+        "source_sha256": "4942e8f36d231a74684d64f35e449c9b0163422b8081c4dbf2da938f6c7a45ee",
+        "target_digest": "32434c0a82159a5430c2b8efd45ab3c0b171b553f412cdb02ee621f388d36e22"
+      },
+      "source": {
+        "authors": [
+          "Béla Bollobás",
+          "Paul Erdős"
+        ],
+        "locator": "Problem 1033, neutral question text, final displayed asymptotic lower bound",
+        "path": "README.md",
+        "prior_credit": "The Erdős Problems index credits Béla Bollobás and Paul Erdős. Erdős’s 1982 survey records their earlier conjecture on a stronger degree-sum bound.",
+        "revision": "c6cf491a96fc12bd011b604842943d8faa448bc4",
+        "sha256": "4942e8f36d231a74684d64f35e449c9b0163422b8081c4dbf2da938f6c7a45ee"
+      },
+      "state": "ready",
+      "target_digest": "32434c0a82159a5430c2b8efd45ab3c0b171b553f412cdb02ee621f388d36e22"
     }
   }
 }
