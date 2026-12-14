@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-003541-FAD6-AsymptoticTriangleDegreeSumAboveMantelThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "32434c0a82159a5430c2b8efd45ab3c0b171b553f412cdb02ee621f388d36e22",
+      "source": {
+        "revision": "c015440b338000ccc542ecec15bb30a2dd4b1895",
+        "path": "README.md",
+        "sha256": "5f8e9e0c55de91a4a5fe9cf6d9502e2656b55e714536dcb4612d34bc69d714ce",
+        "authors": [
+          "Béla Bollobás",
+          "Paul Erdős"
+        ],
+        "locator": "Problem 1033, neutral question text, final displayed asymptotic lower bound",
+        "prior_credit": "The Erdős Problems index credits Béla Bollobás and Paul Erdős. Erdős’s 1982 survey records their earlier conjecture on a stronger degree-sum bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $\\varepsilon>0$, is there a natural number $N$ such that for every $n\\ge N$, every graph $G$ satisfying the assumptions below contains a triangle with vertices $x_1,x_2,x_3$ whose degrees satisfy the following inequality?\n\n$$\n\\deg_G(x_1)+\\deg_G(x_2)+\\deg_G(x_3)\\ge \\bigl(2(\\sqrt{3}-1)-\\varepsilon\\bigr)n\n$$",
+          "title": "Erdős Problem 1033 on an asymptotic lower bound for triangle degree sums",
+          "value": "The proposition fixes the coefficient and allows the bound to be tested uniformly over all graphs above the Mantel threshold for each sufficiently large order."
+        },
+        "zh": {
+          "statement": "是否对每个 $\\varepsilon>0$ 都存在自然数 $N$，使得对所有 $n\\ge N$，每个满足下述假设的图 $G$ 都含有顶点为 $x_1,x_2,x_3$ 的三角形，且这三个顶点的度数满足以下不等式？\n\n$$\n\\deg_G(x_1)+\\deg_G(x_2)+\\deg_G(x_3)\\ge \\bigl(2(\\sqrt{3}-1)-\\varepsilon\\bigr)n\n$$",
+          "title": "Erdős 第 1033 题的三角形顶点度数和渐近下界",
+          "value": "明确渐近下界的系数，并固定误差、顶点数和图之间的量词顺序，使每个充分大的顶点数下的全部合格图适用同一界。"
+        }
+      }
+    }
+  }
 }
