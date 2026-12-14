@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "32434c0a82159a5430c2b8efd45ab3c0b171b553f412cdb02ee621f388d36e22",
       "source": {
-        "revision": "c015440b338000ccc542ecec15bb30a2dd4b1895",
+        "revision": "c6cf491a96fc12bd011b604842943d8faa448bc4",
         "path": "README.md",
-        "sha256": "5f8e9e0c55de91a4a5fe9cf6d9502e2656b55e714536dcb4612d34bc69d714ce",
+        "sha256": "4942e8f36d231a74684d64f35e449c9b0163422b8081c4dbf2da938f6c7a45ee",
         "authors": [
           "Béla Bollobás",
           "Paul Erdős"
